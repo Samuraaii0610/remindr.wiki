@@ -89,7 +89,7 @@ création de groupe et de se déconnecter.
 - Le **schéma de la base de données** est défini dans le fichier `schema.prisma`. Il inclut
 les tables **Users**, **Groups**, **Belong**, et **Reminds**, représentant respectivement les
 utilisateurs, les groupes, les membres des groupes, et les rappels.
-### Problèmes rencontrés
+## Problèmes rencontrés
 - On a eu des **problèmes** au niveau des routes (récupération de données,
 redirections).
 - Lors des **transferts de codes** (pas le projet entier) Baptiste -> Aymeric, le code ne
